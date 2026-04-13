@@ -135,3 +135,4 @@ spec:
 ```
 
 Once the `main` container runs, it will have the AWS configuration (`config.ini` and `credentials.ini`) populated with information from the configmap and secret. Additional usage is to write the cluster ID to a file, which the `main` container will need to `source` as part of its command, to expose `CLUSTERID` as an environment variable, if so desired.
+

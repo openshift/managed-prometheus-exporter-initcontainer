@@ -13,7 +13,7 @@ RUN \
   cd openshift-restclient-python-${ocpythonlibver} && \
   python3 setup.py install
 
-RUN  pip3 install prometheus_client paramiko pyyaml boto3 slackclient && mkdir /openshift-python
+RUN  pip3 install prometheus_client paramiko pyyaml boto3 slackclient "pyasn1>=0.6.4" "aiohttp>=3.14.0" && mkdir /openshift-python
 
 COPY src/init.py /usr/local/bin
 
